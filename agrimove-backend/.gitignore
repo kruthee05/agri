@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+server-test*.log
+full-test-run.log
+seed-test.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Test outputs & reports
+verify-output.txt
+*-output.txt
+structure.txt
+
+# Local Backups
+backups/
+
+# Demo credentials
+demo_accounts.*
+DEMO_ACCOUNTS.md
+demo_credentials.json
